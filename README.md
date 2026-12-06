@@ -25,7 +25,7 @@ Highlights: piano-roll editor with live (in-loop) editing and MIDI recording, fa
 
 ## Download
 
-Get the latest build from the [Releases](../../releases) page. The first public build is coming soon.
+Get the latest build from the [Releases](../../releases) page. The first public build (**v0.9.0**, pre-release) is coming soon. The version number is shown in each program's title bar; see the [changelog](CHANGELOG.md).
 
 ## Using it
 
