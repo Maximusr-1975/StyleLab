@@ -26,6 +26,8 @@ Zamknij **Genos LIVE** i inne programy, które zajmują port MIDI — korzystać
 
 StyleLab nie czyta wewnętrznej pamięci Genosa — pracuje na **plikach na komputerze**. Zanim zaczniesz:
 
+Instalator tworzy foldery `Dokumenty\StyleLab\Styles`, `Pads` i `Voices` i ustawia je w programach przy pierwszym uruchomieniu — wystarczy wrzucić tam swoje pliki (inne foldery nadal wskażesz przyciskiem **Folder…**).
+
 1. Skopiuj **style** (pliki `.sty`, `.prs`, `.T…`) z Genosa na pendrive (*Style → USB* albo menedżer plików Genosa), a stamtąd do folderu na komputerze.
 2. To samo zrób z **Multi Padami** (pliki `.pad`) i z **listą brzmień** używaną w oknie *Voices*.
 3. Wskaż te foldery przyciskiem **Folder…** w oknach *Styles*, *Voices* i *Multi Pad*. Wybór jest zapamiętywany.
@@ -135,6 +137,10 @@ Użyj **⇪ USB→Genos**: wybierz pendrive i folder, kliknij *Wyślij na pendri
 ### Eksperymentalne: sterowanie przez AI (MCP)
 
 StyleLab można sterować z asystenta AI (np. Claude) przez protokół MCP: asystent otwiera style, czyta i edytuje nuty, zmienia brzmienia i odsłuchuje sekcje, a Ty widzisz efekt w programie. To funkcja **eksperymentalna** i **nie jest częścią instalatora** — wymaga Pythona i ręcznej konfiguracji po stronie klienta AI, dlatego na razie jest dostępna na życzenie. Oryginalne style nigdy nie są nadpisywane; każdy zapis pyta o nową nazwę pliku.
+
+### Odinstalowanie
+
+Użyj skrótu **Uninstall StyleLab** w menu Start albo uruchom `uninstall.cmd` ze strony wydania. Ręcznie: usuń folder `%LOCALAPPDATA%\StyleLab` i folder *StyleLab* w menu Start. Twoje pliki w `Dokumenty\StyleLab` (style, pady, brzmienia) **nie** są ruszane.
 
 ## 7. Rozwiązywanie problemów
 

@@ -26,6 +26,8 @@ Close **Genos LIVE** or any other program that holds the MIDI port — only one 
 
 StyleLab does not talk to the Genos' internal storage — it works on **files on your computer**. Before you start:
 
+The installer creates the folders `Documents\StyleLab\Styles`, `Pads` and `Voices` and points the programs at them on first run, so you only need to drop your files there (you can still pick other folders with **Folder…**).
+
 1. Copy your **styles** (`.sty`, `.prs`, `.T…` files) from the Genos to a USB stick (*Style → USB*, or copy them in the Genos file manager), then to a folder on the computer.
 2. Do the same for **Multi Pads** (`.pad` files) and for the **voice list** used by the *Voices* window.
 3. Point StyleLab at those folders with **Folder…** in the *Styles*, *Voices* and *Multi Pad* windows. The choice is remembered.
@@ -135,6 +137,10 @@ Use **⇪ USB→Genos**: pick the USB stick, the folder and press *Send to USB s
 ### Experimental: AI control (MCP)
 
 StyleLab can be driven by an AI assistant (for example Claude) through the Model Context Protocol: the assistant can open styles, read and edit notes, change voices, and audition sections while you watch the result in the program. This is **experimental** and is **not part of the installer** — it needs Python and manual setup on the AI client side, so it is currently available on request only. As always, original styles are never overwritten; every save asks for a new file name.
+
+### Uninstalling
+
+Use **Uninstall StyleLab** in the Start menu, or run `uninstall.cmd` from the release page. To remove it by hand, delete the folder `%LOCALAPPDATA%\StyleLab` and the Start menu folder *StyleLab*. Your own files in `Documents\StyleLab` (styles, pads, voices) are **not** touched.
 
 ## 7. Troubleshooting
 
