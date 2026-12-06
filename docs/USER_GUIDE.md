@@ -132,6 +132,10 @@ Load a style, select a section and press **▶ Preview section**. Use the button
 
 Use **⇪ USB→Genos**: pick the USB stick, the folder and press *Send to USB stick* (optionally eject safely). Plug the stick into the **USB TO DEVICE** socket and load the style from the Genos *Style → USB* menu.
 
+### Experimental: AI control (MCP)
+
+StyleLab can be driven by an AI assistant (for example Claude) through the Model Context Protocol: the assistant can open styles, read and edit notes, change voices, and audition sections while you watch the result in the program. This is **experimental** and is **not part of the installer** — it needs Python and manual setup on the AI client side, so it is currently available on request only. As always, original styles are never overwritten; every save asks for a new file name.
+
 ## 7. Troubleshooting
 
 | Problem | What to do |
@@ -149,6 +153,7 @@ Still stuck? Open an [issue](../../../issues/new/choose) with the style name, th
 Planned, not yet available — no dates promised:
 
 - **Online sharing between users** — publish your own edited styles, pad sets (`.pad`) and fragments, browse what others shared, and download them straight into StyleLab.
+- **MCP in the installer** — AI control without needing Python.
 - Ratings, tags and search (genre, tempo, Genos model).
 - Uploads will be opt-in and only contain what you choose to share; the author keeps the rights to their work. Commercial or Yamaha-owned material will not be accepted.
 

@@ -41,10 +41,15 @@ Get the latest build from the [Releases](../../releases) page. The first public 
 Planned, not yet available — no dates promised:
 
 - **Online sharing between users** — publish your own edited styles, pad sets (`.pad`) and fragments, browse what others shared, and download them straight into StyleLab.
+- **MCP in the installer** — AI control (currently experimental, on request) shipped without needing Python.
 - Ratings, tags and search (genre, tempo, Genos model) for shared items.
 - Uploads will be opt-in and only contain what you choose to share; the author keeps the rights to their work. Commercial or Yamaha-owned material will not be accepted.
 
 Ideas and votes are welcome in the [issues](../../issues/new/choose).
+
+## Experimental: AI control (MCP)
+
+An AI assistant such as Claude can drive StyleLab through the Model Context Protocol — open styles, edit notes, change voices, audition sections. Experimental, not in the installer, available on request. Details in the [user guide](docs/USER_GUIDE.md#experimental-ai-control-mcp).
 
 ## Documentation
 

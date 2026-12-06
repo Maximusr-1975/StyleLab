@@ -132,6 +132,10 @@ Wczytaj styl, zaznacz sekcję i kliknij **▶ Odsłuch sekcji**. Przyciski słu�
 
 Użyj **⇪ USB→Genos**: wybierz pendrive i folder, kliknij *Wyślij na pendrive* (opcjonalnie bezpieczne wysunięcie). Włóż pendrive do gniazda **USB TO DEVICE** i wczytaj styl z menu Genosa *Style → USB*.
 
+### Eksperymentalne: sterowanie przez AI (MCP)
+
+StyleLab można sterować z asystenta AI (np. Claude) przez protokół MCP: asystent otwiera style, czyta i edytuje nuty, zmienia brzmienia i odsłuchuje sekcje, a Ty widzisz efekt w programie. To funkcja **eksperymentalna** i **nie jest częścią instalatora** — wymaga Pythona i ręcznej konfiguracji po stronie klienta AI, dlatego na razie jest dostępna na życzenie. Oryginalne style nigdy nie są nadpisywane; każdy zapis pyta o nową nazwę pliku.
+
 ## 7. Rozwiązywanie problemów
 
 | Problem | Co zrobić |
@@ -149,6 +153,7 @@ Nie pomaga? Zgłoś [problem](../../../issues/new/choose), podając nazwę stylu
 Jeszcze niedostępne, bez obiecanych terminów:
 
 - **Udostępnianie online między użytkownikami** — publikowanie własnych styli, zestawów padów (`.pad`) i fragmentów, przeglądanie tego, co wrzucili inni, i pobieranie prosto do StyleLab.
+- **MCP w instalatorze** — sterowanie przez AI bez potrzeby instalowania Pythona.
 - Oceny, tagi i wyszukiwanie (gatunek, tempo, model Genos).
 - Wysyłanie będzie dobrowolne i obejmie tylko to, co sam wybierzesz; autor zachowuje prawa do swojej pracy. Materiały komercyjne i należące do Yamahy nie będą przyjmowane.
 
