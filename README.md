@@ -25,7 +25,7 @@ Highlights: piano-roll editor with live (in-loop) editing and MIDI recording, fa
 
 ## Download
 
-Download **[StyleLab-Setup-0.9.1.exe](https://github.com/Maximusr-1975/StyleLab/releases/tag/v0.9.1)** (v0.9.1, pre-release, Windows 10/11) from the [Releases](../../releases) page and run it. It installs the three programs for the current user and adds Start menu shortcuts. The installer is not code-signed, so Windows SmartScreen may warn: choose *More info → Run anyway*. The version number is shown in each program's title bar; see the [changelog](CHANGELOG.md).
+Download **[StyleLab-Setup-0.9.2.exe](https://github.com/Maximusr-1975/StyleLab/releases/tag/v0.9.2)** (v0.9.2, pre-release, Windows 10/11) from the [Releases](../../releases) page and run it. It installs the three programs for the current user and adds Start menu shortcuts. The installer is not code-signed, so Windows SmartScreen may warn: choose *More info → Run anyway*. The version number is shown in each program's title bar; see the [changelog](CHANGELOG.md).
 
 ## Uninstalling
 
