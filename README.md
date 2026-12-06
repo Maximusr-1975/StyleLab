@@ -49,6 +49,13 @@ Ideas and votes are welcome in the [issues](../../issues/new/choose).
 - [User guide (English)](docs/USER_GUIDE.md)
 - [Instrukcja obsługi (polski)](docs/INSTRUKCJA.md)
 
+## Legal notices
+
+- **Trademarks.** *Yamaha* and *Genos* are registered trademarks of Yamaha Corporation. They are used here only to state compatibility (nominative use). StyleLab is an independent project, not made, sponsored, approved or endorsed by Yamaha Corporation.
+- **Photographs.** Any photograph of a keyboard shown in this repository was taken by the project author and is the author's own work (all rights reserved; not covered by any open licence). It depicts a privately owned instrument for illustration only. No Yamaha product images, manuals, firmware, styles, voices or other Yamaha content are included.
+- **Your data.** Style (`.sty`/`.prs`) and pad files you use with StyleLab remain yours or their original authors'. Only process and share material you have the right to use.
+- **No warranty.** The software is provided "as is"; see [LICENSE](LICENSE). Keep backups of your styles and of the Genos before sending files to the instrument.
+
 ## Feedback
 
 Found a bug or have an idea? Open an [issue](../../issues/new/choose). Please include the Genos firmware version, the style name and what you expected to hear.
