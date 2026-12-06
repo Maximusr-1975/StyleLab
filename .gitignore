@@ -1,0 +1,11 @@
+*.bak*
+*.sty
+*.prs
+*.pad
+*.mid
+*.pdf
+__pycache__/
+*.pyc
+padmixer.json
+lang.txt
+i18n_missing.txt

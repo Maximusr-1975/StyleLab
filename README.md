@@ -1,0 +1,46 @@
+# StyleLab
+
+Tools for building and remixing **Yamaha Genos** styles — drag fragments between styles, edit notes, and audition everything over MIDI.
+
+> This repository contains **releases, documentation and the issue tracker only**. StyleLab is closed-source freeware; see [LICENSE](LICENSE).
+
+## What's inside
+
+| Program | What it does |
+|---|---|
+| **StyleLab Pads** | Two decks (A / B): drag pads, sections and Multi Pad fragments between styles. A pasted fragment keeps its voice, volume, pan, reverb/chorus/variation sends, EQ, insertion effect and CASM chord rules, so it sounds like the original. Live MIDI preview of styles and Multi Pads on the Genos. |
+| **StyleLab Editor** | Open a style, audition sections, edit notes in a piano roll, change channel programs, send the style to a USB stick. |
+| **StyleLab Remixer** | Copy whole channels or sections from style B into style A, with channel mapping and a favourites library. |
+
+Highlights: piano-roll editor with live (in-loop) editing and MIDI recording, favourites banks, Multi Pad (`.pad`) browser, Genos voice list, English / Polish interface (switch with the 🌐 button).
+
+## Requirements
+
+- Windows 10 / 11
+- A MIDI connection to the Genos (USB) for audition — editing works without it
+- Original styles are never overwritten; every save asks for a new file name
+
+## Download
+
+Get the latest build from the [Releases](../../releases) page. Unzip anywhere and run `StyleLab.exe` (no Python needed).
+
+## Using it
+
+1. Drag a style from the **Styles** list onto **DECK A** and **DECK B**.
+2. Pick the MIDI OUT port at the top (⟳ rescans the ports).
+3. Select pads or sections, choose what to paste (notes / voice / CASM chips) and drop them onto the other deck.
+4. **Save** as a new style and copy it to the Genos (USB stick, or the *USB→Genos* button).
+
+## Feedback
+
+Found a bug or have an idea? Open an [issue](../../issues/new/choose). Please include the Genos firmware version, the style name and what you expected to hear.
+
+## Disclaimer
+
+StyleLab is an independent project and is not affiliated with or endorsed by Yamaha Corporation. *Yamaha* and *Genos* are trademarks of Yamaha Corporation. Use at your own risk and keep backups of your styles.
+
+---
+
+### PL — krótko
+
+StyleLab to zestaw programów do łączenia i przerabiania styli Yamaha Genos: przeciąganie fragmentów między stylami z zachowaniem brzmienia, miksu, efektów i CASM, edytor nut z nagrywaniem MIDI oraz odsłuch na żywo. To repozytorium zawiera tylko wydania, dokumentację i zgłoszenia błędów; program jest darmowy, ale zamknięty (zob. [LICENSE](LICENSE)).
