@@ -132,3 +132,13 @@ Użyj **⇪ USB→Genos**: wybierz pendrive i folder, kliknij *Wyślij na pendri
 | Zły język | Kliknij 🌐 i uruchom program ponownie. |
 
 Nie pomaga? Zgłoś [problem](../../../issues/new/choose), podając nazwę stylu, sekcję i kanały oraz co miałeś usłyszeć.
+
+## 8. Plany na przyszłość
+
+Jeszcze niedostępne, bez obiecanych terminów:
+
+- **Udostępnianie online między użytkownikami** — publikowanie własnych styli, zestawów padów (`.pad`) i fragmentów, przeglądanie tego, co wrzucili inni, i pobieranie prosto do StyleLab.
+- Oceny, tagi i wyszukiwanie (gatunek, tempo, model Genos).
+- Wysyłanie będzie dobrowolne i obejmie tylko to, co sam wybierzesz; autor zachowuje prawa do swojej pracy. Materiały komercyjne i należące do Yamahy nie będą przyjmowane.
+
+Pomysły zgłaszaj w [issues](../../issues/new/choose).

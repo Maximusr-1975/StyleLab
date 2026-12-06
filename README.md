@@ -34,6 +34,16 @@ Get the latest build from the [Releases](../../releases) page. The first public 
 3. Select pads or sections, choose what to paste (notes / voice / CASM chips) and drop them onto the other deck.
 4. **Save** as a new style and copy it to the Genos (USB stick, or the *USB→Genos* button).
 
+## Roadmap
+
+Planned, not yet available — no dates promised:
+
+- **Online sharing between users** — publish your own edited styles, pad sets (`.pad`) and fragments, browse what others shared, and download them straight into StyleLab.
+- Ratings, tags and search (genre, tempo, Genos model) for shared items.
+- Uploads will be opt-in and only contain what you choose to share; the author keeps the rights to their work. Commercial or Yamaha-owned material will not be accepted.
+
+Ideas and votes are welcome in the [issues](../../issues/new/choose).
+
 ## Documentation
 
 - [User guide (English)](docs/USER_GUIDE.md)
@@ -52,3 +62,6 @@ StyleLab is an independent project and is not affiliated with or endorsed by Yam
 ### PL — krótko
 
 StyleLab to zestaw programów do łączenia i przerabiania styli Yamaha Genos: przeciąganie fragmentów między stylami z zachowaniem brzmienia, miksu, efektów i CASM, edytor nut z nagrywaniem MIDI oraz odsłuch na żywo. To repozytorium zawiera tylko wydania, dokumentację i zgłoszenia błędów; program jest darmowy, ale zamknięty (zob. [LICENSE](LICENSE)).
+
+
+Planowane: **udostępnianie online** styli i zestawów padów między użytkownikami (zob. [Roadmap](#roadmap)).

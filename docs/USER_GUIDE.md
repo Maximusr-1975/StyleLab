@@ -132,3 +132,13 @@ Use **⇪ USB→Genos**: pick the USB stick, the folder and press *Send to USB s
 | Wrong language | Press 🌐 and restart the program. |
 
 Still stuck? Open an [issue](../../../issues/new/choose) with the style name, the section/channels and what you expected to hear.
+
+## 8. Roadmap
+
+Planned, not yet available — no dates promised:
+
+- **Online sharing between users** — publish your own edited styles, pad sets (`.pad`) and fragments, browse what others shared, and download them straight into StyleLab.
+- Ratings, tags and search (genre, tempo, Genos model).
+- Uploads will be opt-in and only contain what you choose to share; the author keeps the rights to their work. Commercial or Yamaha-owned material will not be accepted.
+
+Send ideas via [issues](../../issues/new/choose).
