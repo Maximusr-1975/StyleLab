@@ -6,6 +6,9 @@ Tools for building and remixing **Yamaha Genos** styles — drag fragments betwe
 
 ## What's inside
 
+![StyleLab Pads](docs/img/pads.png)
+
+
 | Program | What it does |
 |---|---|
 | **StyleLab Pads** | Two decks (A / B): drag pads, sections and Multi Pad fragments between styles. A pasted fragment keeps its voice, volume, pan, reverb/chorus/variation sends, EQ, insertion effect and CASM chord rules, so it sounds like the original. Live MIDI preview of styles and Multi Pads on the Genos. |

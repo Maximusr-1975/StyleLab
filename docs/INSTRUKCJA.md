@@ -25,6 +25,11 @@ Zamknij **Genos LIVE** i inne programy, które zajmują port MIDI — korzystać
 ## 2. StyleLab Pads
 
 ### Układ
+
+![Dwa decki](img/decks.png)
+
+![StyleLab Pads](img/pads.png)
+
 - **DECK A / DECK B** — każdy deck trzyma jeden styl. Wiersze to osiem kanałów stylu (Rhythm 1/2, Bass, Chord 1/2, Pad, Phrase 1/2), kolumny to sekcje (Intro, Main A–D, Fill, Ending). Każda komórka to **pad**.
 - **Panele boczne** — *STYLE* (biblioteka), *BRZMIENIA*, *★ ULUBIONE*, *PAD* (Multi Pad). Otwierasz je przyciskami u góry po prawej.
 - **Pasek górny** — wybór portu z **⟳**, **▶ A + B** (odsłuch zaznaczenia z obu decków), **■ STOP** oraz przełączniki *co wklejać*.
@@ -70,6 +75,9 @@ Zaznacz komórki i kliknij **★ Do ulubionych**, żeby zapisać fragment w bank
 
 ## 3. Edytor nut (piano roll)
 
+![Piano roll](img/piano-roll.png)
+
+
 Otwierasz go z menu pada (**Edytuj nuty**) w Pads albo zaznaczając jeden kanał w Editorze (działa też dwuklik).
 
 - **Dodanie nuty**: dwuklik w siatce. **Usunięcie**: prawy klik na nucie albo zaznaczenie i **Delete**.
@@ -95,6 +103,9 @@ Otwierasz go z menu pada (**Edytuj nuty**) w Pads albo zaznaczając jeden kanał
 4. Kliknij **● Nagrywaj**. Nuty nagrane w poprzednich przejściach słychać w kolejnych. **■ Zakończ nagranie** dodaje nuty (Ctrl+Z cofa) i uruchamia pętlę.
 
 ## 4. StyleLab Remixer
+
+![Remixer](img/remixer.png)
+
 
 1. Wczytaj **ŹRÓDŁO** (styl B) i **CEL** (styl A) z biblioteki: dwuklik = źródło, przycisk = cel.
 2. W siatce źródła (kanał × sekcja) zaznacz komórki — albo cały wiersz/kolumnę klikając nagłówek.

@@ -25,6 +25,11 @@ Close **Genos LIVE** or any other program that holds the MIDI port — only one 
 ## 2. StyleLab Pads
 
 ### Layout
+
+![Two decks](img/decks.png)
+
+![StyleLab Pads](img/pads.png)
+
 - **DECK A / DECK B** — each deck holds one style. Rows are the eight style channels (Rhythm 1/2, Bass, Chord 1/2, Pad, Phrase 1/2); columns are the sections (Intro, Main A–D, Fill, Ending). Each cell is a **pad**.
 - **Side panels** — *STYLES* (library), *VOICES*, *★ FAVOURITES*, *PAD* (Multi Pad). Open them with the buttons at the top right.
 - **Top bar** — port selector with **⟳**, **▶ A + B** (play the selection from both decks), **■ STOP**, and the *what to paste* chips.
@@ -70,6 +75,9 @@ Select cells and press **★ To favourites** to store a fragment in a bank. Drag
 
 ## 3. Piano-roll note editor
 
+![Piano roll](img/piano-roll.png)
+
+
 Open it from a pad menu (**Edit notes**) in Pads, or by selecting one channel in the Editor (double-click also opens it).
 
 - **Add a note**: double-click in the grid. **Delete**: right-click a note, or select and press **Delete**.
@@ -95,6 +103,9 @@ Open it from a pad menu (**Edit notes**) in Pads, or by selecting one channel in
 4. Press **● Record**. Notes recorded in earlier passes are heard in the next ones. **■ Finish recording** adds the notes (Ctrl+Z undoes) and starts the loop.
 
 ## 4. StyleLab Remixer
+
+![Remixer](img/remixer.png)
+
 
 1. Load the **SOURCE** (style B) and the **TARGET** (style A) from the library: double-click = source, button = target.
 2. In the source grid (channel × section) select cells — or a whole row/column by clicking its header.
