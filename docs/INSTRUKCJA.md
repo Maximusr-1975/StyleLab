@@ -22,6 +22,17 @@ StyleLab to zestaw trzech programów do styli Yamaha Genos:
 
 Zamknij **Genos LIVE** i inne programy, które zajmują port MIDI — korzystać z niego może jeden program naraz.
 
+### Pliki z Genosa
+
+StyleLab nie czyta wewnętrznej pamięci Genosa — pracuje na **plikach na komputerze**. Zanim zaczniesz:
+
+1. Skopiuj **style** (pliki `.sty`, `.prs`, `.T…`) z Genosa na pendrive (*Style → USB* albo menedżer plików Genosa), a stamtąd do folderu na komputerze.
+2. To samo zrób z **Multi Padami** (pliki `.pad`) i z **listą brzmień** używaną w oknie *Voices*.
+3. Wskaż te foldery przyciskiem **Folder…** w oknach *Styles*, *Voices* i *Multi Pad*. Wybór jest zapamiętywany.
+4. Po pracy zapisz jako **nowy** plik i przenieś go z powrotem przyciskiem **USB→Genos** (rozdział 6).
+
+Odsłuch na żywo przez MIDI wymaga Genosa podłączonego USB, ale edycja, zapis i kopiowanie plików działają bez niego.
+
 ## 2. StyleLab Pads
 
 ### Układ

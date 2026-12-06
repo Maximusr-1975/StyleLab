@@ -29,6 +29,8 @@ Get the latest build from the [Releases](../../releases) page. The first public 
 
 ## Using it
 
+> StyleLab works on files on your computer: first copy your styles, Multi Pads and voice list from the Genos via a USB stick (see the [guide](docs/USER_GUIDE.md#getting-your-files-from-the-genos)).
+
 1. Drag a style from the **Styles** list onto **DECK A** and **DECK B**.
 2. Pick the MIDI OUT port at the top (⟳ rescans the ports).
 3. Select pads or sections, choose what to paste (notes / voice / CASM chips) and drop them onto the other deck.

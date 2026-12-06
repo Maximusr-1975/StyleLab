@@ -22,6 +22,17 @@ StyleLab is a set of three programs for Yamaha Genos styles:
 
 Close **Genos LIVE** or any other program that holds the MIDI port — only one program can use it at a time.
 
+### Getting your files from the Genos
+
+StyleLab does not talk to the Genos' internal storage — it works on **files on your computer**. Before you start:
+
+1. Copy your **styles** (`.sty`, `.prs`, `.T…` files) from the Genos to a USB stick (*Style → USB*, or copy them in the Genos file manager), then to a folder on the computer.
+2. Do the same for **Multi Pads** (`.pad` files) and for the **voice list** used by the *Voices* window.
+3. Point StyleLab at those folders with **Folder…** in the *Styles*, *Voices* and *Multi Pad* windows. The choice is remembered.
+4. When you are done, save as a **new** file and bring it back with **USB→Genos** (see section 6).
+
+Live audition over MIDI needs the Genos connected by USB, but editing, saving and copying files work without it.
+
 ## 2. StyleLab Pads
 
 ### Layout
