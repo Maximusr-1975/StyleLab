@@ -22,7 +22,7 @@ Highlights: piano-roll editor with live (in-loop) editing and MIDI recording, fa
 
 ## Download
 
-Get the latest build from the [Releases](../../releases) page. Unzip anywhere and run `StyleLab.exe` (no Python needed).
+Get the latest build from the [Releases](../../releases) page. The first public build is coming soon.
 
 ## Using it
 
@@ -30,6 +30,11 @@ Get the latest build from the [Releases](../../releases) page. Unzip anywhere an
 2. Pick the MIDI OUT port at the top (⟳ rescans the ports).
 3. Select pads or sections, choose what to paste (notes / voice / CASM chips) and drop them onto the other deck.
 4. **Save** as a new style and copy it to the Genos (USB stick, or the *USB→Genos* button).
+
+## Documentation
+
+- [User guide (English)](docs/USER_GUIDE.md)
+- [Instrukcja obsługi (polski)](docs/INSTRUKCJA.md)
 
 ## Feedback
 
